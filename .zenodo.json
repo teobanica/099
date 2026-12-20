@@ -1,0 +1,27 @@
+{
+  "title": "Vanishing ideals of noncommutative curves and surfaces",
+  "description": "We study which matrix solutions recover the defining ideal of a noncommutative hypersurface and which recover its universal norm. In at least three variables, a very general self-adjoint lift of a real polynomial of degree m admits a local ideal test through degree d in size floor(md/2) + 1 near every smooth real zero. For smooth compact real hypersurfaces we construct two compact lifts that agree through any prescribed matrix size. One is archimedean and the other admits a faithful unbounded representation. For two concentric spheres perturbed by a double commutator with real coefficient of absolute value at most 1/5 or at least 4/5, we prove residual finite dimensionality already in three coordinates. We obtain the sharp bound for the double commutator on the free ball and determine the limiting norms as the coefficient tends to zero. We also prove residual finite dimensionality for the free real and complex spheres and free projective space. This release includes the 70-page preprint, LaTeX source and a Python program for exact checks.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Codex 6.3"
+    }
+  ],
+  "keywords": [
+    "noncommutative algebraic geometry",
+    "vanishing ideals",
+    "free real Nullstellensatz",
+    "matrix points",
+    "residual finite dimensionality",
+    "universal C*-algebras",
+    "free spheres",
+    "free projective space",
+    "commutator inequalities"
+  ]
+}
